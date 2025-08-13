@@ -39,4 +39,5 @@ if __name__ == "__main__":
     final_text = transcribe_full_audio(path)
     with open("transcription.txt", "w") as f:
         f.write(final_text)
-    print("✅ Transcription saved to 'transcription.txt'")
+    print(" Transcription saved to 'transcription.txt'")
+
